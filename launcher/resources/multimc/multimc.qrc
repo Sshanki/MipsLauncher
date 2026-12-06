@@ -236,6 +236,15 @@
         <file>scalable/discord.svg</file>
 
         <!-- flat instance icons CC BY-SA 4.0, Santiago Cézar -->
+        <file>scalable/instances/pug_fawn.svg</file>
+        <file>scalable/instances/pug_black.svg</file>
+        <file>scalable/instances/pug_cream.svg</file>
+        <file>scalable/instances/pug_santa.svg</file>
+        <file>scalable/instances/pug_crown.svg</file>
+        <file>scalable/instances/pug_party.svg</file>
+        <file>scalable/instances/pug_bone.svg</file>
+        <file>scalable/instances/pug_paw.svg</file>
+        <file>scalable/instances/pug_ball.svg</file>
         <file>scalable/instances/chicken.svg</file>
         <file>scalable/instances/creeper.svg</file>
         <file>scalable/instances/enderpearl.svg</file>
