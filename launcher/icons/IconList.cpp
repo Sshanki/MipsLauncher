@@ -56,7 +56,9 @@ IconList::IconList(const QStringList& builtinPaths, const QString& path, QObject
         QDir instanceIcons(builtinPath);
         auto fileInfoList = instanceIcons.entryInfoList(QDir::Files, QDir::Name);
         for (const auto& fileInfo : fileInfoList) {
-            builtinNames.insert(fileInfo.completeBaseName());
+            // Mips Launcher: only offer the pug icons, hide the stock Prism/MultiMC ones
+            if (fileInfo.completeBaseName().startsWith("pug_"))
+                builtinNames.insert(fileInfo.completeBaseName());
         }
     }
     for (const auto& builtinName : builtinNames) {

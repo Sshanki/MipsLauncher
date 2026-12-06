@@ -267,7 +267,6 @@
         <file>32x32/instances/chicken_legacy.png</file>
         <file>128x128/instances/pug_crown.png</file>
         <file>128x128/instances/pug_crown_silver.png</file>
-        <file>128x128/instances/pug_crown_black.png</file>
         <file>128x128/instances/pug_crown_apricot.png</file>
         <file>128x128/instances/pug_crown_silver_ok.png</file>
         <file>128x128/instances/pug_crown_black_ok.png</file>
@@ -275,14 +274,12 @@
         <file>128x128/instances/pug_lts.png</file>
         <file>128x128/instances/pug_builder.png</file>
         <file>128x128/instances/pug_builder_silver.png</file>
-        <file>128x128/instances/pug_builder_black.png</file>
         <file>128x128/instances/pug_builder_orange.png</file>
         <file>128x128/instances/pug_wrench.png</file>
         <file>128x128/instances/pug_alert.png</file>
         <file>128x128/instances/pug_headset_silver.png</file>
         <file>128x128/instances/pug_headset.png</file>
         <file>128x128/instances/pug_headset_silver.png</file>
-        <file>128x128/instances/pug_headset_black.png</file>
         <file>128x128/instances/pug_headset_apricot.png</file>
         <file>128x128/instances/pug_black_grumpy.png</file>
         <file>128x128/instances/pug_alpha.png</file>
