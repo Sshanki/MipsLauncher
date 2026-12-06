@@ -41,6 +41,7 @@
 #include <QRandomGenerator>
 #include <algorithm>
 #include "FileSystem.h"
+#include <QFile>
 #include "Json.h"
 #include "Result.h"
 
@@ -51,7 +52,8 @@ QString BasicCatPack::path() const
     const auto xmas = QDate(now.year(), 12, 25);
     const auto halloween = QDate(now.year(), 10, 31);
 
-    QString cat = QString(":/backgrounds/%1").arg(m_id);
+    const QString base = QString(":/backgrounds/%1").arg(m_id);
+    QString cat = base;
     if (std::abs(now.daysTo(xmas)) <= 4) {
         cat += "-xmas";
     } else if (std::abs(now.daysTo(halloween)) <= 4) {
@@ -59,7 +61,8 @@ QString BasicCatPack::path() const
     } else if (std::abs(now.daysTo(birthday)) <= 12) {
         cat += "-bday";
     }
-    return cat;
+    // not every pack ships seasonal variants: fall back to the base image
+    return QFile::exists(cat) ? cat : base;
 }
 
 JsonCatPack::PartialDate partialDate(QJsonObject date)

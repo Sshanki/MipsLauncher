@@ -321,6 +321,10 @@ QString ThemeManager::addCatPack(std::unique_ptr<CatPack> catPack)
 void ThemeManager::initializeCatPacks()
 {
     QList<std::pair<QString, QString>> defaultCats{ { "mips", QObject::tr("Mips the Pug") },
+                                                    { "mips-selfie", QObject::tr("Pug: Selfie") },
+                                                    { "mips-puppy", QObject::tr("Pug: Puppy") },
+                                                    { "mips-scarf", QObject::tr("Pug: Puppy in a Scarf") },
+                                                    { "mips-chill", QObject::tr("Pug: Chill") },
                                                     { "kitteh", QObject::tr("Background Cat (from MultiMC)") },
                                                     { "rory", QObject::tr("Rory ID 11 (drawn by Ashtaka)") },
                                                     { "rory-flat", QObject::tr("Rory ID 11 (flat edition, drawn by Ashtaka)") },
