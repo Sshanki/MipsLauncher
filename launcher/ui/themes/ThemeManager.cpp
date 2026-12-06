@@ -327,7 +327,6 @@ void ThemeManager::initializeCatPacks()
                                                     { "mips-sweater", QObject::tr("Pug: Red Sweater") },
                                                     { "mips-little", QObject::tr("Pug: Little Puppy") },
                                                     { "mips-sleepy", QObject::tr("Pug: Sleepy") },
-                                                    { "mips-walk", QObject::tr("Pug: On a Walk") },
                                                     { "mips-midna", QObject::tr("Pug: Midna") },
                                                     { "mips-beige", QObject::tr("Pug: Beige") },
                                                     { "mips-sitting", QObject::tr("Pug: Sitting") } };
