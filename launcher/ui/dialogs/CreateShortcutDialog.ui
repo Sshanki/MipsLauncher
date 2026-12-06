@@ -26,7 +26,7 @@
       <widget class="QToolButton" name="iconButton">
        <property name="icon">
         <iconset>
-         <normaloff>:/icons/instances/pug_fawn</normaloff>:/icons/instances/pug_fawn</iconset>
+         <normaloff>:/icons/multimc/128x128/instances/pug_crown.png</normaloff>:/icons/multimc/128x128/instances/pug_crown.png</iconset>
        </property>
        <property name="iconSize">
         <size>

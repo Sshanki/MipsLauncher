@@ -435,7 +435,7 @@ QIcon IconList::getIcon(const QString& key) const
         return m_icons[iconIndex].icon();
 
     // Fallback for icons that don't exist.b
-    iconIndex = getIconIndex("pug_fawn");
+    iconIndex = getIconIndex("pug_crown");
 
     if (iconIndex != -1)
         return m_icons[iconIndex].icon();
@@ -444,7 +444,7 @@ QIcon IconList::getIcon(const QString& key) const
 
 int IconList::getIconIndex(const QString& key) const
 {
-    auto iter = m_nameIndex.find(key == "default" ? "pug_fawn" : key);
+    auto iter = m_nameIndex.find(key == "default" ? "pug_crown" : key);
     if (iter != m_nameIndex.end())
         return *iter;
 

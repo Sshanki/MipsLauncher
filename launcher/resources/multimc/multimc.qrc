@@ -236,15 +236,6 @@
         <file>scalable/discord.svg</file>
 
         <!-- flat instance icons CC BY-SA 4.0, Santiago Cézar -->
-        <file>scalable/instances/pug_fawn.svg</file>
-        <file>scalable/instances/pug_black.svg</file>
-        <file>scalable/instances/pug_cream.svg</file>
-        <file>scalable/instances/pug_santa.svg</file>
-        <file>scalable/instances/pug_crown.svg</file>
-        <file>scalable/instances/pug_party.svg</file>
-        <file>scalable/instances/pug_bone.svg</file>
-        <file>scalable/instances/pug_paw.svg</file>
-        <file>scalable/instances/pug_ball.svg</file>
         <file>scalable/instances/chicken.svg</file>
         <file>scalable/instances/creeper.svg</file>
         <file>scalable/instances/enderpearl.svg</file>
@@ -274,6 +265,49 @@
 
         <!-- instance icons -->
         <file>32x32/instances/chicken_legacy.png</file>
+        <file>128x128/instances/pug_crown.png</file>
+        <file>128x128/instances/pug_crown_silver.png</file>
+        <file>128x128/instances/pug_crown_black.png</file>
+        <file>128x128/instances/pug_crown_apricot.png</file>
+        <file>128x128/instances/pug_crown_silver_ok.png</file>
+        <file>128x128/instances/pug_crown_black_ok.png</file>
+        <file>128x128/instances/pug_crown_gears.png</file>
+        <file>128x128/instances/pug_lts.png</file>
+        <file>128x128/instances/pug_builder.png</file>
+        <file>128x128/instances/pug_builder_silver.png</file>
+        <file>128x128/instances/pug_builder_black.png</file>
+        <file>128x128/instances/pug_builder_orange.png</file>
+        <file>128x128/instances/pug_wrench.png</file>
+        <file>128x128/instances/pug_alert.png</file>
+        <file>128x128/instances/pug_headset_silver.png</file>
+        <file>128x128/instances/pug_headset.png</file>
+        <file>128x128/instances/pug_headset_silver.png</file>
+        <file>128x128/instances/pug_headset_black.png</file>
+        <file>128x128/instances/pug_headset_apricot.png</file>
+        <file>128x128/instances/pug_black_grumpy.png</file>
+        <file>128x128/instances/pug_alpha.png</file>
+        <file>128x128/instances/pug_code.png</file>
+        <file>128x128/instances/pug_sword.png</file>
+        <file>128x128/instances/pug_sword_fawn.png</file>
+        <file>128x128/instances/pug_sword_silver.png</file>
+        <file>128x128/instances/pug_sword_black.png</file>
+        <file>128x128/instances/pug_diamond_helmet.png</file>
+        <file>128x128/instances/pug_gamer.png</file>
+        <file>128x128/instances/pug_axe.png</file>
+        <file>128x128/instances/pug_black_old.png</file>
+        <file>128x128/instances/pug_modded.png</file>
+        <file>128x128/instances/pug_santa.png</file>
+        <file>128x128/instances/pug_santa_fawn.png</file>
+        <file>128x128/instances/pug_santa_silver.png</file>
+        <file>128x128/instances/pug_santa_black.png</file>
+        <file>128x128/instances/pug_bone.png</file>
+        <file>128x128/instances/pug_happy.png</file>
+        <file>128x128/instances/pug_happy_fawn.png</file>
+        <file>128x128/instances/pug_happy_silver.png</file>
+        <file>128x128/instances/pug_happy_black.png</file>
+        <file>128x128/instances/pug_custom.png</file>
+        <file>128x128/instances/pug_nerd_gamer.png</file>
+        <file>128x128/instances/pug_black_mail.png</file>
         <file>128x128/instances/chicken_legacy.png</file>
 
         <file>32x32/instances/creeper_legacy.png</file>
