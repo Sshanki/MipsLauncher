@@ -18,6 +18,7 @@
  */
 
 #include "ResourceDownloadDialog.h"
+#include "BuildConfig.h"
 #include <QList>
 
 #include <QPushButton>
@@ -160,6 +161,7 @@ void ResourceDownloadDialog::connectButtons()
     connect(cancelButton, &QPushButton::clicked, this, &ResourceDownloadDialog::reject);
 
     auto* helpButton = m_buttons.button(QDialogButtonBox::Help);
+    helpButton->setVisible(!BuildConfig.HELP_URL.isEmpty());
     connect(helpButton, &QPushButton::clicked, m_container, &PageContainer::help);
 }
 

@@ -237,7 +237,7 @@ void PageContainer::help()
 {
     if (m_currentPage) {
         QString pageId = m_currentPage->helpPage();
-        if (pageId.isEmpty()) {
+        if (pageId.isEmpty() || BuildConfig.HELP_URL.isEmpty()) {
             return;
         }
         DesktopServices::openUrl(QUrl(BuildConfig.HELP_URL.arg(pageId)));

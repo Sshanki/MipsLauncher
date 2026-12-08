@@ -413,8 +413,12 @@ MainWindow::MainWindow(QWidget* parent) : QMainWindow(parent), ui(new Ui::MainWi
     // TODO: refresh accounts here?
     // auto accounts = APPLICATION->accounts();
 
-    // load the news
-    {
+    // load the news (the news bar is hidden entirely when no feed is configured)
+    if (BuildConfig.NEWS_RSS_URL.isEmpty()) {
+        ui->newsToolBar->hide();
+        ui->newsToolBar->toggleViewAction()->setVisible(false);
+        ui->actionMoreNews->setVisible(false);
+    } else {
         m_newsChecker->reloadNews();
         updateNewsLabel();
     }
@@ -816,6 +820,10 @@ bool MainWindow::eventFilter(QObject* obj, QEvent* ev)
 
 void MainWindow::updateNewsLabel()
 {
+    if (BuildConfig.NEWS_RSS_URL.isEmpty()) {
+        ui->actionMoreNews->setVisible(false);
+        return;
+    }
     if (m_newsChecker->isLoadingNews()) {
         newsLabel->setText(tr("Loading news..."));
         newsLabel->setEnabled(false);

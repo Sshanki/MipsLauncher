@@ -35,6 +35,7 @@
  */
 
 #include "InstanceWindow.h"
+#include "BuildConfig.h"
 #include "Application.h"
 
 #include <QCloseEvent>
@@ -81,6 +82,7 @@ InstanceWindow::InstanceWindow(MinecraftInstance* instance, QWidget* parent) : Q
 
         auto btnHelp = new QPushButton(this);
         btnHelp->setText(tr("Help"));
+        btnHelp->setVisible(!BuildConfig.HELP_URL.isEmpty());
         horizontalLayout->addWidget(btnHelp);
         connect(btnHelp, &QPushButton::clicked, m_container, &PageContainer::help);
 

@@ -36,6 +36,7 @@
  */
 
 #include "WorldListPage.h"
+#include "BuildConfig.h"
 #include "AssertHelpers.h"
 #include "Commandline.h"
 #include "minecraft/WorldList.h"
@@ -316,6 +317,8 @@ void WorldListPage::on_actionData_Packs_triggered()
     auto* buttonBox = new QDialogButtonBox(QDialogButtonBox::Close | QDialogButtonBox::Help);
     connect(buttonBox, &QDialogButtonBox::rejected, dialog, &QDialog::reject);
     connect(buttonBox, &QDialogButtonBox::helpRequested, pageContainer, &PageContainer::help);
+    if (BuildConfig.HELP_URL.isEmpty())
+        buttonBox->button(QDialogButtonBox::Help)->setVisible(false);
     layout->addWidget(buttonBox);
 
     dialog->setLayout(layout);

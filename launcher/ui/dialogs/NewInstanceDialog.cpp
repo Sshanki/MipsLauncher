@@ -35,6 +35,7 @@
  */
 
 #include "NewInstanceDialog.h"
+#include "BuildConfig.h"
 #include "Json.h"
 #ifdef Q_OS_WIN
 #include "StringUtils.h"
@@ -175,6 +176,7 @@ NewInstanceDialog::NewInstanceDialog(const QString& initialGroup,
     helpButton->setDefault(false);
     helpButton->setAutoDefault(false);
     helpButton->setText(tr("Help"));
+    helpButton->setVisible(!BuildConfig.HELP_URL.isEmpty());
     connect(helpButton, &QPushButton::clicked, m_container, &PageContainer::help);
 
     if (!url.isEmpty()) {

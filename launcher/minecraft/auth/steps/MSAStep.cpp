@@ -118,6 +118,12 @@ MSAStep::MSAStep(AccountData* data, bool silent) : AuthStep(data), m_silent(sile
 
     {
         auto replyHandler = new LoggingOAuthHttpServerReplyHandler(this);
+        if (BuildConfig.LOGIN_CALLBACK_URL.isEmpty()) {
+            replyHandler->setCallbackText(QString(R"XXX(<!DOCTYPE html><html><head><meta charset="utf-8"><title>%1</title></head>
+    <body style="font-family:sans-serif;background:#282a2e;color:#e8e9eb;text-align:center;padding-top:15vh">
+    <h1 style="color:#e8a05c">%1</h1><p>Login successful. You can close this tab and return to the launcher.</p></body></html>)XXX")
+                                              .arg(BuildConfig.LAUNCHER_DISPLAYNAME));
+        } else
         replyHandler->setCallbackText(QString(R"XXX(
     <noscript>
       <meta http-equiv="Refresh" content="0; URL=%1" />
