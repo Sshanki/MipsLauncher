@@ -41,6 +41,7 @@
  */
 
 #include "Application.h"
+#include "MipsVersion.h"
 #include "BuildConfig.h"
 
 #include "DataMigrationTask.h"
@@ -302,7 +303,7 @@ Application::Application(int& argc, char** argv) : QApplication(argc, argv)
     setOrganizationName(BuildConfig.LAUNCHER_NAME);
     setOrganizationDomain(BuildConfig.LAUNCHER_DOMAIN);
     setApplicationName(BuildConfig.LAUNCHER_NAME);
-    setApplicationDisplayName(QString("%1 %2").arg(BuildConfig.LAUNCHER_DISPLAYNAME, BuildConfig.printableVersionString()));
+    setApplicationDisplayName(QString("%1 v%2").arg(BuildConfig.LAUNCHER_DISPLAYNAME, MIPS_VERSION));
     setApplicationVersion(BuildConfig.printableVersionString() + "\n" + BuildConfig.GIT_COMMIT);
     setDesktopFileName(BuildConfig.LAUNCHER_APPID);
 
@@ -1272,12 +1273,8 @@ bool Application::createSetupWizard()
             settings()->set("IconTheme", defaultIconTheme);
         }
         if (!validWidgets) {
-#if defined(Q_OS_LINUX)
-            const QString style = "system";
-#else
-            const QString style = darkMode ? QStringLiteral("dark") : QStringLiteral("bright");
-
-#endif
+            // Mips Launcher: default to the flat Mips themes
+            const QString style = darkMode ? QStringLiteral("mips_dark") : QStringLiteral("mips_light");
 
             settings()->set("ApplicationTheme", style);
         }

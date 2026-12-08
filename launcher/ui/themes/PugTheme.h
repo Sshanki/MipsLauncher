@@ -13,10 +13,11 @@
 #include <QString>
 #include "FusionTheme.h"
 
-/// Built-in pug-colored widget themes (Fawn, Black, Apricot-light).
+/// Built-in Mips widget themes: flat, rounded, modern-desktop look (Arc/Adwaita style),
+/// in neutral (Mips Dark / Mips Light) and pug-colored (Fawn / Black / Cream) palettes.
 class PugTheme : public FusionTheme {
    public:
-    enum class Variant { Fawn, Black, Cream };
+    enum class Variant { MipsDark, MipsLight, Fawn, Black, Cream };
 
     explicit PugTheme(Variant variant) : m_variant(variant) {}
     virtual ~PugTheme() {}
@@ -24,12 +25,15 @@ class PugTheme : public FusionTheme {
     QString id() override;
     QString name() override;
     QString tooltip() override;
-    bool hasStyleSheet() override { return false; }
-    QString appStyleSheet() override { return ""; }
+    bool hasStyleSheet() override { return true; }
+    QString appStyleSheet() override;
     QPalette colorScheme() override;
     double fadeAmount() override { return 0.5; }
     QColor fadeColor() override;
 
    private:
+    bool isDark() const { return m_variant != Variant::MipsLight && m_variant != Variant::Cream; }
+    QPalette basePalette() const;
+
     Variant m_variant;
 };

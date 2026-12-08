@@ -147,7 +147,8 @@ void ThemeManager::initializeWidgets()
     auto darkThemeId = addTheme(std::make_unique<DarkTheme>());
     themeDebugLog() << "Loading Built-in Theme:" << darkThemeId;
     themeDebugLog() << "Loading Built-in Theme:" << addTheme(std::make_unique<BrightTheme>());
-    for (auto v : { PugTheme::Variant::Fawn, PugTheme::Variant::Black, PugTheme::Variant::Cream }) {
+    for (auto v : { PugTheme::Variant::MipsDark, PugTheme::Variant::MipsLight, PugTheme::Variant::Fawn, PugTheme::Variant::Black,
+                    PugTheme::Variant::Cream }) {
         themeDebugLog() << "Loading Built-in Theme:" << addTheme(std::make_unique<PugTheme>(v));
     }
 

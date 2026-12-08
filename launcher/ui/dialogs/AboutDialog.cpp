@@ -37,6 +37,7 @@
 #include <QIcon>
 #include "Application.h"
 #include "BuildConfig.h"
+#include "MipsVersion.h"
 #include "Markdown.h"
 #include "StringUtils.h"
 #include "ui_AboutDialog.h"
@@ -92,7 +93,7 @@ AboutDialog::AboutDialog(QWidget* parent) : QDialog(parent), ui(new Ui::AboutDia
     ui->icon->setPixmap(APPLICATION->logo().pixmap(64));
     ui->title->setText(launcherName);
 
-    ui->versionLabel->setText(BuildConfig.printableVersionString());
+    ui->versionLabel->setText(tr("v%1, based on Prism Launcher %2").arg(MIPS_VERSION, BuildConfig.printableVersionString()));
 
     if (!BuildConfig.BUILD_PLATFORM.isEmpty())
         ui->platformLabel->setText(tr("Platform") + ": " + BuildConfig.BUILD_PLATFORM);
@@ -117,7 +118,7 @@ AboutDialog::AboutDialog(QWidget* parent) : QDialog(parent), ui(new Ui::AboutDia
     QString urlText("<html><head/><body><p><a href=\"%1\">%1</a></p></body></html>");
     ui->urlLabel->setText(urlText.arg(BuildConfig.LAUNCHER_GIT));
 
-    ui->copyLabel->setText(BuildConfig.LAUNCHER_COPYRIGHT);
+    ui->copyLabel->setText(QStringLiteral(u"© 2026 Mips Launcher\n") + BuildConfig.LAUNCHER_COPYRIGHT);
 
     connect(ui->closeButton, &QPushButton::clicked, this, &AboutDialog::close);
 
