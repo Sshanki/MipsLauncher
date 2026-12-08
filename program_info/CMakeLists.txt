@@ -12,7 +12,7 @@ set(Launcher_CommonName "MipsLauncher")
 set(Launcher_DisplayName "Mips Launcher")
 set(Launcher_AppID "org.prismlauncher.PrismLauncher")
 set(Launcher_Domain "prismlauncher.org")
-set(Launcher_Git "https://github.com/Sshanki/PrismLauncher")
+set(Launcher_Git "https://github.com/Sshanki/MipsLauncher")
 
 set(Launcher_Name "${Launcher_CommonName}" PARENT_SCOPE)
 set(Launcher_DisplayName "${Launcher_DisplayName}" PARENT_SCOPE)
